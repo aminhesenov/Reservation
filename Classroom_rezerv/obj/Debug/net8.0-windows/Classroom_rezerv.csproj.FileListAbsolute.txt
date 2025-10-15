@@ -1,0 +1,16 @@
+D:\C# lesson\Classroom_rezerv\Classroom_rezerv\bin\Debug\net8.0-windows\Classroom_rezerv.exe
+D:\C# lesson\Classroom_rezerv\Classroom_rezerv\bin\Debug\net8.0-windows\Classroom_rezerv.deps.json
+D:\C# lesson\Classroom_rezerv\Classroom_rezerv\bin\Debug\net8.0-windows\Classroom_rezerv.runtimeconfig.json
+D:\C# lesson\Classroom_rezerv\Classroom_rezerv\bin\Debug\net8.0-windows\Classroom_rezerv.dll
+D:\C# lesson\Classroom_rezerv\Classroom_rezerv\bin\Debug\net8.0-windows\Classroom_rezerv.pdb
+D:\C# lesson\Classroom_rezerv\Classroom_rezerv\obj\Debug\net8.0-windows\Classroom_rezerv.Form1.resources
+D:\C# lesson\Classroom_rezerv\Classroom_rezerv\obj\Debug\net8.0-windows\Classroom_rezerv.csproj.GenerateResource.cache
+D:\C# lesson\Classroom_rezerv\Classroom_rezerv\obj\Debug\net8.0-windows\Classroom_rezerv.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# lesson\Classroom_rezerv\Classroom_rezerv\obj\Debug\net8.0-windows\Classroom_rezerv.AssemblyInfoInputs.cache
+D:\C# lesson\Classroom_rezerv\Classroom_rezerv\obj\Debug\net8.0-windows\Classroom_rezerv.AssemblyInfo.cs
+D:\C# lesson\Classroom_rezerv\Classroom_rezerv\obj\Debug\net8.0-windows\Classroom_rezerv.csproj.CoreCompileInputs.cache
+D:\C# lesson\Classroom_rezerv\Classroom_rezerv\obj\Debug\net8.0-windows\Classroom_rezerv.dll
+D:\C# lesson\Classroom_rezerv\Classroom_rezerv\obj\Debug\net8.0-windows\refint\Classroom_rezerv.dll
+D:\C# lesson\Classroom_rezerv\Classroom_rezerv\obj\Debug\net8.0-windows\Classroom_rezerv.pdb
+D:\C# lesson\Classroom_rezerv\Classroom_rezerv\obj\Debug\net8.0-windows\Classroom_rezerv.genruntimeconfig.cache
+D:\C# lesson\Classroom_rezerv\Classroom_rezerv\obj\Debug\net8.0-windows\ref\Classroom_rezerv.dll
